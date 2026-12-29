@@ -1,4 +1,4 @@
-package model;
+package model;// package
 
 public class universitymember {
     private int memberId;
